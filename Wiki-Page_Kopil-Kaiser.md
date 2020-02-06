@@ -1,5 +1,7 @@
-# Hi! I am Kopil. Welcome to my wiki!
-## This page will explain about our group project and the role I will be working on the project.
+# Hi guys! Kopil here. Welcome to my wiki!
+## _This page will explain about our group project and the role I will be working on the project._
+
+***
 
 ### Understanding the Assignment:
 

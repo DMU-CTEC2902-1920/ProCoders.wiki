@@ -1,23 +1,5 @@
 # Hi guys! Kopil here. Welcome to my wiki!
-## _This page will explain about our group project and the role I will be working on the project._
-
-***
-
-### Understanding the Assignment:
-
-What is the coursework about?
-* Create an Empty MVC ASP.NET project in a group of 4 members. 
-* It is an web based system and we will be using the GitHub platform, where we will be collaborating together to complete this work.
-
-We will each have our own GitHub Repositories. In which we will work on a branch copied from the dev branch which will be a copy of the master branch
-
-### Learning outcomes from this coursework:
-
-* Presenting design documentation to correspond with a system.
-* Managing the development of a system with other team members.
-* Writing syntactically correct programs using the constructs of the programming language.
-* Addressing issues of quality, maintainability, correctness and robustness in the software development process.
-* Using modern frameworks and APIs to develops software
+##This page will explain about the role I will be working on the project._
 
 ### My role: System Analyst
 

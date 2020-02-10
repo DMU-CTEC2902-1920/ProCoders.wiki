@@ -1,6 +1,6 @@
 Welcome to the ProCoders wiki!
 
-## _This page will explain about our group project
+## This page will explain about our group project
 ### Understanding the Assignment:
 
 What is the coursework about?

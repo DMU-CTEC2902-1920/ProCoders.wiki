@@ -18,7 +18,7 @@ We will each have our own GitHub Repositories. In which we will work on a branch
 
 ***
 
-## **Article/Story Website:**
+## **Our project- Article/Story Website:**
 * People will be able to write stories or articles
 * Users will be able to create profile which will have stories
 * Stories or articles are categorised by type (politics, fan-fiction)
@@ -26,7 +26,7 @@ We will each have our own GitHub Repositories. In which we will work on a branch
 * At the side of the page of the story there should be a note for users to mention mistakes, suggestions
 * Home page listing stories by date
 * Users profile (having their stories, comments)
-* Users will be able to do voting on stories by popularity (up-down votes)s
+* Users will be able to do voting on stories by popularity (up-down votes)
 * Stories being tagged by keywords, having same tagged stories in a keyword group
 * Search and browse the stories
 * Preview a story before publishing

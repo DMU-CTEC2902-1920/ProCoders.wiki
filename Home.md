@@ -1,7 +1,7 @@
 Welcome to the ProCoders wiki!
 
 ## This page will explain about our group project
-### Understanding the Assignment:
+**### Understanding the Assignment:**
 
 What is the coursework about?
 * Create an Empty MVC ASP.NET project in a group of 4 members. 
@@ -9,7 +9,7 @@ What is the coursework about?
 
 We will each have our own GitHub Repositories. In which we will work on a branch copied from the dev branch which will be a copy of the master branch
 
-### Learning outcomes from this coursework:
+**### Learning outcomes from this coursework:**
 
 * Presenting design documentation to correspond with a system.
 * Managing the development of a system with other team members.
@@ -17,10 +17,12 @@ We will each have our own GitHub Repositories. In which we will work on a branch
 * Addressing issues of quality, maintainability, correctness and robustness in the software development process.
 * Using modern frameworks and APIs to develops software
 
-Article/Story Website:
+***
+
+## # **Article/Story Website:**
 -people able to write stories or articles
 -users able to create profile which will have stories
--stories or articles are categorized by type (politics, fan-fiction)
+-stories or articles are categorised by type (politics, fan-fiction)
 -users able to comment on each other stories which will be at the footer where they will discuss with each other
 -at the side of the page of the story there should be a note for users to mention mistakes, suggestions
 -home page listing stories by date

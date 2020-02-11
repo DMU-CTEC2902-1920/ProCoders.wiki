@@ -14,19 +14,19 @@ We will each have our own GitHub Repositories. In which we will work on a branch
 * Managing the development of a system with other team members.
 * Writing syntactically correct programs using the constructs of the programming language.
 * Addressing issues of quality, maintainability, correctness and robustness in the software development process.
-* Using modern frameworks and APIs to develops software
+* Using modern frameworks and APIs to develops software.
 
 ***
 
 ## **Our project- Article/Story Website:**
-* People will be able to write stories or articles
-* Users will be able to create profile which will have stories
-* Stories or articles are categorised by type (politics, fan-fiction)
-* Users will be able to comment on each other stories which will be at the footer where they will discuss with each other
-* At the side of the page of the story there should be a note for users to mention mistakes, suggestions
-* Home page listing stories by date
-* Users profile (having their stories, comments)
-* Users will be able to do voting on stories by popularity (up-down votes)
-* Stories being tagged by keywords, having same tagged stories in a keyword group
-* Search and browse the stories
-* Preview a story before publishing
+* People will be able to write stories or articles.
+* Users will be able to create profile which will have stories.
+* Stories or articles are categorised by type (politics, fan-fiction).
+* Users will be able to comment on each other stories which will be at the footer where they will discuss with each other.
+* At the side of the page of the story there should be a note for users to mention mistakes, suggestions.
+* Home page listing stories by date.
+* Users profile (having their stories, comments).
+* Users will be able to do voting on stories by popularity (up-down votes).
+* Stories being tagged by keywords, having same tagged stories in a keyword group.
+* Search and browse the stories.
+* Preview a story before publishing.

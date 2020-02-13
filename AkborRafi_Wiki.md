@@ -1,0 +1,4 @@
+# My role: Developer
+
+
+I am one of the developer in my group where I have responsibility for the system. According to the rule me and my fellow developer to improving some codes as well. I will develop the system, according to that, I will purse myself to do the modification back of keeping project works in GitHub repository. I will do work on the assign issues which is facing by my fellow developer and my fellow developer will be fixed the issues which is facing by me. We will follow some rules for the develop our system which maintain according to the Object Oriented principle as standard and display the code in a clean and tidy with good comments, it will be help to the other developer and system analysers to understand the codes clearly. 

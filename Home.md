@@ -21,6 +21,7 @@ We will each have our own GitHub Repositories. In which we will work on a branch
 ## **Our project- Article/Story Website:**
 * People will be able to write stories or articles.
 * Users will be able to create profile which will have a list of their stories.
+* Users will be able to bookmark stories in their profile.
 * Stories or articles are categorised by type (politics, fan-fiction).
 * Users will be able to comment on each other stories which will be at the footer where they will discuss with each other.
 * At the side of the page of the story there should be a note for users to mention mistakes, suggestions.

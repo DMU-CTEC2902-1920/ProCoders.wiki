@@ -3,7 +3,7 @@ Welcome to the ProCoders wiki!
 ## This page will explain about our group project
 ## **Understanding the Assignment:**
 What is the coursework about?
-* Create an Empty MVC ASP.NET project in a group of 4 members. 
+* Create an Empty/Full MVC ASP.NET project in a group of 4 members. 
 * It is an web based system and we will be using the GitHub platform, where we will be collaborating together to complete this work.
 
 We will each have our own GitHub Repositories. In which we will work on a branch copied from the dev branch which will be a copy of the master branch

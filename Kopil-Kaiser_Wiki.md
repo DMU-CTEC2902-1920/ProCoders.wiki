@@ -1,5 +1,5 @@
 # Hi guys! Kopil here. Welcome to my wiki!
-### This page will explain about the role I will be working on the project.
+This page will explain about the role I will be working on the project.
 
 ### My role: System Analyst
 

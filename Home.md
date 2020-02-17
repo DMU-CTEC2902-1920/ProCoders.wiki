@@ -6,6 +6,8 @@ What is the coursework about?
 * Create an Empty/Full MVC ASP.NET project in a group of 4 members. 
 * It is an web based system and we will be using the GitHub platform, where we will be collaborating together to complete this work.
 
+We will be managing our code in Microsoft Visual Studio
+
 We will each have our own GitHub Repositories. In which we will work on a branch copied from the dev branch which will be a copy of the master branch
 
 ## **Learning outcomes from this coursework:**

@@ -28,7 +28,7 @@ We will each have our own GitHub Repositories. In which we will work on a branch
 * Home page listing stories by date.
 * Users profile will contain history of their stories and comments.
 * Users will be able to vote on stories by popularity (up-down votes).
-* Stories being tagged by keywords, stories are group by keywords.
+* Stories being tagged by keywords, stories are grouped by keywords.
 * Search and browse the stories in the website.
 * Users able to edit their stories, and system keeping track of all the different edits.
 * Preview a story before publishing.

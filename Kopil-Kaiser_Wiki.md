@@ -4,7 +4,7 @@
 ### My role: System Analyst
 
 ### Expectations from my role:
-* As a System Analyst, I will be responsible to analyse, model and design the system.
+  As a System Analyst, I will be responsible to analyse, model and design the system.
 * Assign issues to the members who will be working as developers.
 * Responsible for keeping project works organized in our GitHub repository. 
 * One of the key requirement is documentation, where designs include: User Interface(UI) diagram, 

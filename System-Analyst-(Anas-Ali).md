@@ -5,5 +5,5 @@ As a system analyst, I will be responsible for designing and modelling the syste
 I am looking forward to working with my fellow team members as well as make the proposed system successful by contribution and persuasiveness. 
 
 
-![](![UI_diagram](https://user-images.githubusercontent.com/59835554/77252914-f90f4d80-6c4e-11ea-886c-5c37eac75fb0.PNG))
+![](https://drive.google.com/open?id=1w5LuN5VzM29IFwaL9VE5cBpXpda2JY2x)
 

@@ -11,5 +11,5 @@ UI Diagram link:
 ![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/UI_diagram.PNG)
 
 Sequence Diagram
-![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/SequenceDiagram.qsee)
+https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/SequenceDiagram.qsee
 

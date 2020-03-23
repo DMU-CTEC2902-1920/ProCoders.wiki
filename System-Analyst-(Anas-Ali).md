@@ -8,7 +8,7 @@ Use Case Diagram
 ![](https://drive.google.com/open?id=1zxfyo8Qe0BShDyK60iRsLKOwEJ_8XbSt)
 
 UI Diagram link:
-![](https://drive.google.com/open?id=1w5LuN5VzM29IFwaL9VE5cBpXpda2JY2x)
+![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/UI_diagram.PNG)
 
 Sequence Diagram
-![](https://drive.google.com/open?id=1ZJ7eR_W3NayTRKguiRJEtoEZyHlSvpt6)
+

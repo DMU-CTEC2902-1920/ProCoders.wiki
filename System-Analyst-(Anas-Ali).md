@@ -10,3 +10,5 @@ Use Case Diagram
 UI Diagram link:
 ![](https://drive.google.com/open?id=1w5LuN5VzM29IFwaL9VE5cBpXpda2JY2x)
 
+Sequence Diagram
+![](https://drive.google.com/open?id=1ZJ7eR_W3NayTRKguiRJEtoEZyHlSvpt6)

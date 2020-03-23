@@ -5,7 +5,7 @@ As a system analyst, I will be responsible for designing and modelling the syste
 I am looking forward to working with my fellow team members as well as make the proposed system successful by contribution and persuasiveness. 
 
 Use Case Diagram
-![](https://drive.google.com/open?id=1zxfyo8Qe0BShDyK60iRsLKOwEJ_8XbSt)
+![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/UseCase.PNG)
 
 UI Diagram link:
 ![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/UI_diagram.PNG)

@@ -12,4 +12,5 @@ Unified Modelling Language(UML) Class diagram, Use Case diagram and Test Plans. 
 * Understand and analyze the codes provided by the developers. 
 * Link the plan and documentation to our development.
 
+**StoryBeeHive UML Class Diagram:**
 ![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/StoryBHClassDiagram.PNG)

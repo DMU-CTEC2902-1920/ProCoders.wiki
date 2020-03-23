@@ -5,4 +5,4 @@ As a Developer, I will be responsible for the system which I and my fellow devel
 
 ![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/StoryBeeHive%20LOGO.png)
 
-https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/Prototype.jpeg
+![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/Prototype.jpeg)

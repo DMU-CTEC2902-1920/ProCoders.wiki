@@ -9,6 +9,8 @@ Use Case Diagram
 
 UI Diagram link:
 ![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/UI_diagram.PNG)
+Navigational flow diagram
+![](https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/Navigational_Flow_Diagram.png)
 
 Sequence Diagram
 https://github.com/DMU-CTEC2902-1920/ProCoders/blob/master/SequenceDiagram.qsee
